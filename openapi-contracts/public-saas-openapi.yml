@@ -27,7 +27,8 @@ info:
     - Getting the connection status for a specific MQTT client
 
   contact:
-    email: support@hivemq.com
+    name: HiveMQ Support
+    url: https://app.hivemq.com/get-help
   version: 1.0.0
 externalDocs:
   description: HiveMQ Cloud documentation
