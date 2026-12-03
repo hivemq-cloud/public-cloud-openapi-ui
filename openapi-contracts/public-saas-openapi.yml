@@ -938,7 +938,7 @@ paths:
                     errors:
                       - title: Cursor not valid anymore
                         detail: "The passed cursor is not valid anymore, you can request\
-                        \ this resource without a cursor to start from the beginning"
+                         \ this resource without a cursor to start from the beginning"
               schema:
                 $ref: '#/components/schemas/Errors'
           description: Cursor not valid anymore
@@ -953,7 +953,7 @@ paths:
                     errors:
                       - title: Endpoint not active yet
                         detail: "Not all cluster nodes support this endpoint yet, please\
-                        \ try again later"
+                         \ try again later"
               schema:
                 $ref: '#/components/schemas/Errors'
           description: Not all cluster nodes at minimum version
